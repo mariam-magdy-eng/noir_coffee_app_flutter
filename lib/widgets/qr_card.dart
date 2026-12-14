@@ -22,7 +22,7 @@ class QrCard extends StatelessWidget {
               color: const Color(0xFFFFFFFF),
               borderRadius: BorderRadius.circular(16),
             ),
-            child: Image.asset('assets/Img - QR Code for order #NR-849.png', width: 160, height: 160),
+            child: Image.asset('assets/qr.png', width: 160, height: 160),
           ),
           const SizedBox(height: 16),
           const Text(
