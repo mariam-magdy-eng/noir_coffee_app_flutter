@@ -4,6 +4,7 @@ class ProudctModel {
   String subtitel;
   int? count;
   double price;
+   double? rating;
 
   ProudctModel({
     required this.image,
@@ -11,6 +12,8 @@ class ProudctModel {
     required this.titel,
     required this.subtitel,
     required this.count,
+    this.rating,
+
   });
 }
 
@@ -21,6 +24,7 @@ List<ProudctModel> favproudct = [
     titel: "Velvet Caramel",
     subtitel: "Medium • Oat Milk",
     count: 1,
+    rating: 4.9,
   ),
 
   ProudctModel(
@@ -29,6 +33,7 @@ List<ProudctModel> favproudct = [
     titel: "Noir Espresso",
     subtitel: "Double Ristretto",
     count: 1,
+    rating: 4.8,
   ),
 
   ProudctModel(
@@ -37,6 +42,7 @@ List<ProudctModel> favproudct = [
     titel: "Oat Cortado",
     subtitel: "Small • Barista Oat",
     count: 1,
+    rating: 4.9,
   ),
 ProudctModel(
     image: "assets/Noir Mocha.png",
@@ -44,6 +50,7 @@ ProudctModel(
     titel: "Noir Mocha",
     subtitel: "72% Dark Cacao",
     count: 1,
+    rating: 4.7,
   ),
   
 
