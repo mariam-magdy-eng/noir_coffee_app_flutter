@@ -4,23 +4,6 @@ import 'package:flutter_team2_project/brew_guide_screen.dart';
 import 'package:flutter_team2_project/coffee_product_model.dart';
 import 'package:flutter_team2_project/roast_beans_screen.dart';
 
-
-void main() {
-  runApp(App());
-}
-
-class App extends StatelessWidget {
-  const App({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: RoasteryScreen(),
-    );
-  }
-}
-
 class RoasteryScreen extends StatefulWidget {
   const RoasteryScreen({super.key});
 
