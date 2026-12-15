@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/brew_guide_model.dart';
+import 'package:flutter_team2_project/brew_guide_screen.dart';
 import 'package:flutter_team2_project/coffee_product_model.dart';
 import 'package:flutter_team2_project/roast_beans_screen.dart';
+
 
 void main() {
   runApp(App());
@@ -28,6 +31,7 @@ class RoasteryScreen extends StatefulWidget {
 class _RoasteryScreenState extends State<RoasteryScreen> {
   String pageTitle = "Roast Beans";
   final products = CoffeeProduct.coffeeProducts;
+  final guides = BrewGuide.guides;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -83,8 +87,9 @@ class _RoasteryScreenState extends State<RoasteryScreen> {
               ),
 
               SizedBox(height: 30),
-
-              RoastBeansScreen(products: products),
+              pageTitle == "Roast Beans"
+                  ? RoastBeansScreen(products: products)
+                  : BrewGuidesScreen(guides: guides),
             ],
           ),
         ),
