@@ -2,10 +2,7 @@ class BrewGuide {
   final String imageAsset;
   final List<String> steps;
 
-  const BrewGuide({
-    required this.imageAsset,
-    required this.steps,
-  });
+  const BrewGuide({required this.imageAsset, required this.steps});
 
   static const List<BrewGuide> guides = [
     BrewGuide(

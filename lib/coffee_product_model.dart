@@ -20,7 +20,7 @@ class CoffeeProduct {
       name: 'Obsidian Reserve',
       weight: '250G',
       roastLevel: 'Dark Roast',
-      tastingNotes: ['Dark Chocolate', 'Hazelnut', 'Toffee'],
+      tastingNotes: ['Dark Chocolate', 'Hazelnut'],
       price: 22.00,
       imageAsset: 'assets/ObsidianReserve.png',
     ),

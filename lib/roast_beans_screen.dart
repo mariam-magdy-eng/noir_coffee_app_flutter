@@ -10,11 +10,11 @@ class RoastBeansScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Expanded(
       child: GridView.builder(
-        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-          crossAxisCount: 2,
+        gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+          maxCrossAxisExtent: 220,
+          mainAxisExtent: 330,
           crossAxisSpacing: 12,
           mainAxisSpacing: 12,
-          mainAxisExtent: 310,
         ),
         itemBuilder: (context, index) => ProductCard(item: products[index]),
         itemCount: products.length,
