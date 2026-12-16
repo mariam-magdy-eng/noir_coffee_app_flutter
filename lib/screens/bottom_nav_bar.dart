@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/screens/cart_screen.dart';
 import 'package:flutter_team2_project/screens/favorites_screen.dart';
 import 'package:flutter_team2_project/screens/home_screen.dart';
+import 'package:flutter_team2_project/screens/profile_screen.dart';
+import '/roastery_screen.dart';
 
 class BottomNavBar extends StatefulWidget {
   const BottomNavBar({super.key});
@@ -11,25 +14,24 @@ class BottomNavBar extends StatefulWidget {
 
 class _BottomNavBarState extends State<BottomNavBar> {
   int currentindex = 0;
-  final List<Widget> screens = const [
-  HomeScreen(),
-  Center(child: Text('Roastery')),
-  FavoritesScreen(),
-  Center(child: Text('Cart')),
-  Center(child: Text('Profile')),
-];
+  final List<Widget> screens = [
+    HomeScreen(),
+    RoasteryScreen(),
+    FavoritesScreen(),
+    CartScreen(),
+    ProfileScreen(),
+  ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      
       body: screens[currentindex],
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Color(0xFF0F0E0E),
         selectedItemColor: Color(0xffD4AF37),
         unselectedItemColor: Color(0xffE2E2E2),
-        onTap: (index){
+        onTap: (index) {
           setState(() {
-            currentindex=index;
+            currentindex = index;
           });
         },
         currentIndex: currentindex,
@@ -38,18 +40,13 @@ class _BottomNavBarState extends State<BottomNavBar> {
           BottomNavigationBarItem(
             icon: Icon(Icons.home_outlined),
             label: "Home",
-        
           ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.coffee),
-            label: "Roastery",
-          ),
+          BottomNavigationBarItem(icon: Icon(Icons.coffee), label: "Roastery"),
           BottomNavigationBarItem(
             icon: Icon(Icons.favorite),
             label: "Favorite",
           ),
-          
-          
+
           BottomNavigationBarItem(
             icon: Icon(Icons.shopping_bag_outlined),
             label: "Cart",
@@ -58,8 +55,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
             icon: Icon(Icons.person_outline),
             label: "Profile",
           ),
-        ]
-        
+        ],
       ),
     );
   }
