@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:noir_roast_luxury_coffee_app/login_screen.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/app_button.dart';
+import 'package:flutter_team2_project/screens/login_screen.dart';
+import 'package:flutter_team2_project/widgets/app_button.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -98,19 +98,18 @@ class OnboardingScreen extends StatelessWidget {
                 ),
 
                 SizedBox(height: 24),
-                 AppButton(
-                    text: "Get Started",
-                    color: Color(0xffC67C4E),
-                    textColor: Color(0xff0F0E0E),
-                    iconData: Icons.arrow_forward,
-                     onTap: () {
-                  Navigator.pushReplacement(
-                    context,
-                    MaterialPageRoute(builder: (context) => LoginScreen()),
-                  );
-                },
-                  ),
-                
+                AppButton(
+                  text: "Get Started",
+                  color: Color(0xffC67C4E),
+                  textColor: Color(0xff0F0E0E),
+                  iconData: Icons.arrow_forward,
+                  onTap: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(builder: (context) => LoginScreen()),
+                    );
+                  },
+                ),
               ],
             ),
           ),

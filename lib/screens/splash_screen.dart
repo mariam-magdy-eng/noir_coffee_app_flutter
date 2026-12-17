@@ -1,31 +1,31 @@
-
 import 'package:flutter/material.dart';
 import 'package:linear_progress_bar/linear_progress_bar.dart';
-import 'package:noir_roast_luxury_coffee_app/onboarding_screen.dart';
+import 'package:flutter_team2_project/screens/onboarding_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
-
 }
 
 class _SplashScreenState extends State<SplashScreen> {
   @override
-   void initState() {
+  void initState() {
     nextPage();
     super.initState();
   }
-   void nextPage() {
+
+  void nextPage() {
     Future.delayed(Duration(seconds: 3), () {
       Navigator.pushAndRemoveUntil(
         context,
-        MaterialPageRoute(builder: (context) =>OnboardingScreen()),
+        MaterialPageRoute(builder: (context) => OnboardingScreen()),
         (e) => false,
       );
     });
   }
+
   Widget build(BuildContext context) {
     return Scaffold(
       body: Container(

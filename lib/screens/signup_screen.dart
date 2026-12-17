@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:noir_roast_luxury_coffee_app/login_screen.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/app_back_button.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/app_button.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/app_card.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/code_button.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/information_feild.dart';
-import 'package:noir_roast_luxury_coffee_app/widgets/login_button.dart';
+import 'package:flutter_team2_project/screens/login_screen.dart';
+import 'package:flutter_team2_project/widgets/app_back_button.dart';
+import 'package:flutter_team2_project/widgets/app_button.dart';
+import 'package:flutter_team2_project/widgets/app_card.dart';
+import 'package:flutter_team2_project/widgets/code_button.dart';
+import 'package:flutter_team2_project/widgets/information_feild.dart';
+import 'package:flutter_team2_project/widgets/login_button.dart';
 
 class SignupScreen extends StatelessWidget {
   const SignupScreen({super.key});
