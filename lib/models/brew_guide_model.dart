@@ -1,4 +1,4 @@
-class BrewGuide {
+﻿class BrewGuide {
   final String imageAsset;
   final List<String> steps;
 
@@ -6,7 +6,7 @@ class BrewGuide {
 
   static const List<BrewGuide> guides = [
     BrewGuide(
-      imageAsset: 'assets/v60PourOver.png',
+      imageAsset: 'assets/images/brew_guides/v60PourOver.png',
       steps: [
         'Rinse paper filter and bloom grounds with 40ml water at 93°C.',
         'Pour in slow concentric spirals to 180ml, keeping the bed level.',
@@ -14,7 +14,7 @@ class BrewGuide {
       ],
     ),
     BrewGuide(
-      imageAsset: 'assets/chemex.png',
+      imageAsset: 'assets/images/brew_guides/chemex.png',
       steps: [
         'Wet thick Chemex filter thoroughly and add medium-coarse grounds.',
         'Saturate with 60ml water to degas, then pour steadily in pulses.',
@@ -22,7 +22,7 @@ class BrewGuide {
       ],
     ),
     BrewGuide(
-      imageAsset: 'assets/frenchPress.png',
+      imageAsset: 'assets/images/brew_guides/frenchPress.png',
       steps: [
         'Add coarse-ground coffee and pour 480ml hot water evenly.',
         'Steep uncovered for 4 minutes, then gently break and skim crust.',

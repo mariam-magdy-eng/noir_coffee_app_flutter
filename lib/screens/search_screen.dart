@@ -23,6 +23,7 @@ class SearchScreen extends StatelessWidget {
                 children: [
                   AppBackButton(
                     icon: Icons.arrow_back,
+                    onTap: () => Navigator.pop(context),
                     backgroundColor: Color(0xff1C1917),
                     iconColor: Color(0xffFFFFFF),
                     borderColor: Color(0xff2E2925),

@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/brew_guide_model.dart';
-import 'package:flutter_team2_project/brew_guide_screen.dart';
-import 'package:flutter_team2_project/coffee_product_model.dart';
-import 'package:flutter_team2_project/roast_beans_screen.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/models/brew_guide_model.dart';
+import 'package:flutter_team2_project/screens/brew_guide_screen.dart';
+import 'package:flutter_team2_project/models/coffee_product_model.dart';
+import 'package:flutter_team2_project/screens/roast_beans_screen.dart';
 
 class RoasteryScreen extends StatefulWidget {
   const RoasteryScreen({super.key});

@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/Screens/bottom_nav_bar.dart';
 import 'package:flutter_team2_project/screens/signup_screen.dart';
 import 'package:flutter_team2_project/widgets/app_button.dart';
 import 'package:flutter_team2_project/widgets/information_feild.dart';
@@ -20,7 +21,7 @@ class LoginScreen extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    Image.asset("assets/Background+Border.png"),
+                    Image.asset("assets/icons/Background+Border.png"),
                     SizedBox(width: 8),
                     Text(
                       "NOIR ROAST",
@@ -103,7 +104,11 @@ class LoginScreen extends StatelessWidget {
                   text: "Login",
                   color: Color(0xffC67C4E),
                   textColor: Color(0xff0F0E0E),
-                  onTap: () {},
+                  onTap: () => Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => BottomNavBar()),
+                    (route) => false,
+                  ),
                 ),
                 SizedBox(height: 30),
 
@@ -135,7 +140,7 @@ class LoginScreen extends StatelessWidget {
                         text: "Google",
                         textColor: Color(0xffFFFFFF),
                         color: Color(0xff2E2925),
-                        image: "assets/Vector.png",
+                        image: "assets/icons/Vector.png",
                         borderColor: Color(0xff1C1917),
                       ),
                     ),
@@ -146,7 +151,7 @@ class LoginScreen extends StatelessWidget {
                         text: "Apple",
                         textColor: Color(0xffFFFFFF),
                         color: Color(0xff2E2925),
-                        image: "assets/Vector (1).png",
+                        image: "assets/icons/Vector (1).png",
                         borderColor: Color(0xff1C1917),
                       ),
                     ),
@@ -183,16 +188,23 @@ class LoginScreen extends StatelessWidget {
                   ],
                 ),
 
-                SizedBox(height: 80),
+                SizedBox(height: 20),
                 Center(
-                  child: Text(
-                    "Continue as Guest",
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight(600),
-                      color: Color(0xffA39E93),
-                      decoration: TextDecoration.underline,
-                      decorationColor: Color(0xff3D3631),
+                  child: InkWell(
+                    onTap: () => Navigator.pushAndRemoveUntil(
+                      context,
+                      MaterialPageRoute(builder: (context) => BottomNavBar()),
+                      (route) => false,
+                    ),
+                    child: Text(
+                      "Continue as Guest",
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight(600),
+                        color: Color(0xffA39E93),
+                        decoration: TextDecoration.underline,
+                        decorationColor: Color(0xff3D3631),
+                      ),
                     ),
                   ),
                 ),

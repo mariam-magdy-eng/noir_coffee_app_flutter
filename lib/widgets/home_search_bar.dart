@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/screens/search_screen.dart';
 
 class HomeSearchBar extends StatelessWidget {
   const HomeSearchBar({super.key});
@@ -34,14 +35,20 @@ class HomeSearchBar extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 8),
-        Container(
-          width: 48,
-          height: 48,
-          decoration: BoxDecoration(
-            color: const Color(0xFFC67C4E),
-            borderRadius: BorderRadius.circular(16),
+        InkWell(
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => SearchScreen()),
           ),
-          child: const Icon(Icons.tune, size: 18, color: Color(0xFF0F0E0E)),
+          child: Container(
+            width: 48,
+            height: 48,
+            decoration: BoxDecoration(
+              color: const Color(0xFFC67C4E),
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: const Icon(Icons.tune, size: 18, color: Color(0xFF0F0E0E)),
+          ),
         ),
       ],
     );

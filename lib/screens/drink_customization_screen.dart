@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/models/proudut_model.dart';
 
 class DrinkCustomizationScreen extends StatefulWidget {
-  const DrinkCustomizationScreen({super.key});
-
+  const DrinkCustomizationScreen({super.key, required this.product});
+  final ProudctModel product;
   @override
   State<DrinkCustomizationScreen> createState() =>
       _DrinkCustomizationScreenState();
@@ -43,7 +44,7 @@ class _DrinkCustomizationScreenState extends State<DrinkCustomizationScreen> {
               children: [
                 Image.asset(
                   height: 280,
-                  "assets/CaramelEstate.png",
+                  widget.product.image,
                   fit: BoxFit.cover,
                   width: double.infinity,
                 ),
@@ -52,17 +53,20 @@ class _DrinkCustomizationScreenState extends State<DrinkCustomizationScreen> {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Container(
-                        padding: EdgeInsets.all(12),
-                        decoration: BoxDecoration(
-                          color: Color(0xFF2E2925),
-                          borderRadius: BorderRadius.circular(16),
-                          border: Border.all(color: Color(0xFF2E2925)),
-                        ),
-                        child: Icon(
-                          Icons.arrow_back,
-                          color: Colors.white,
-                          size: 18,
+                      InkWell(
+                        onTap: () => Navigator.pop(context),
+                        child: Container(
+                          padding: EdgeInsets.all(12),
+                          decoration: BoxDecoration(
+                            color: Color(0xFF2E2925),
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(color: Color(0xFF2E2925)),
+                          ),
+                          child: Icon(
+                            Icons.arrow_back,
+                            color: Colors.white,
+                            size: 18,
+                          ),
                         ),
                       ),
                       Container(
@@ -94,7 +98,7 @@ class _DrinkCustomizationScreenState extends State<DrinkCustomizationScreen> {
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Text(
-                        "Velvet Caramel",
+                        widget.product.titel,
                         style: TextStyle(
                           fontSize: 28,
                           fontWeight: FontWeight.w700,
@@ -122,7 +126,7 @@ class _DrinkCustomizationScreenState extends State<DrinkCustomizationScreen> {
                             ),
                             SizedBox(width: 3),
                             Text(
-                              "4.9",
+                              "${widget.product.rating}",
                               style: TextStyle(
                                 fontSize: 13,
                                 color: Colors.white,

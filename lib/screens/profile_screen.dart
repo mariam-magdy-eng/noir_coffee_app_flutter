@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
-import 'package:flutter_team2_project/profile&setting/account_settings_section.dart';
-import 'package:flutter_team2_project/profile&setting/header_profile.dart';
-import 'package:flutter_team2_project/profile&setting/user_profile_card.dart';
+import 'package:flutter_team2_project/widgets/profile/account_settings_section.dart';
+import 'package:flutter_team2_project/widgets/profile/header_profile.dart';
+import 'package:flutter_team2_project/widgets/profile/user_profile_card.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});

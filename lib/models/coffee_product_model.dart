@@ -1,4 +1,4 @@
-class CoffeeProduct {
+﻿class CoffeeProduct {
   final String name;
   final String weight;
   final String roastLevel;
@@ -22,7 +22,7 @@ class CoffeeProduct {
       roastLevel: 'Dark Roast',
       tastingNotes: ['Dark Chocolate', 'Hazelnut'],
       price: 22.00,
-      imageAsset: 'assets/ObsidianReserve.png',
+      imageAsset: 'assets/images/products/ObsidianReserve.png',
     ),
     CoffeeProduct(
       name: 'Caramel Estate',
@@ -30,7 +30,7 @@ class CoffeeProduct {
       roastLevel: 'Medium',
       tastingNotes: ['Hazelnut', 'Toffee'],
       price: 38.00,
-      imageAsset: 'assets/CaramelEstate.png',
+      imageAsset: 'assets/images/products/CaramelEstate.png',
     ),
     CoffeeProduct(
       name: 'Midnight Geisha',
@@ -38,7 +38,7 @@ class CoffeeProduct {
       roastLevel: 'Light-Med',
       tastingNotes: ['Bergamot', 'Cacao'],
       price: 28.00,
-      imageAsset: 'assets/MidnightGeisha.png',
+      imageAsset: 'assets/images/products/MidnightGeisha.png',
     ),
     CoffeeProduct(
       name: 'Velvet Bourbon',
@@ -46,7 +46,7 @@ class CoffeeProduct {
       roastLevel: 'Espresso',
       tastingNotes: ['Molasses', 'Almond'],
       price: 36.00,
-      imageAsset: 'assets/VelvetBourbon.png',
+      imageAsset: 'assets/images/products/VelvetBourbon.png',
     ),
   ];
 }

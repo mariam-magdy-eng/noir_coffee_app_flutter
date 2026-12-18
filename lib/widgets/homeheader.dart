@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/screens/branchs_screen.dart';
 
 class HomeHeader extends StatelessWidget {
   const HomeHeader({super.key});
@@ -7,28 +8,31 @@ class HomeHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        const Column(
+        Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
+            const Text(
               'Good Morning, Julian',
               style: TextStyle(fontSize: 14, color: Color(0xFFA39E93)),
             ),
-            SizedBox(height: 4),
+            const SizedBox(height: 4),
             Row(
               children: [
-                Icon(
+                const Icon(
                   Icons.location_on_outlined,
                   size: 20,
                   color: Color(0xFFD4AF37),
                 ),
-                SizedBox(width: 6),
-                Text(
-                  'Downtown Flagship ▾',
-                  style: TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w600,
-                    color: Color(0xFFFFFFFF),
+                const SizedBox(width: 6),
+                InkWell(
+                  onTap: ()=>Navigator.push(context, MaterialPageRoute(builder: (context)=>BranchsScreen())),
+                  child: const Text(
+                    'Downtown Flagship ▾',
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      color: Color(0xFFFFFFFF),
+                    ),
                   ),
                 ),
               ],

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
 
 class UserProfileCard extends StatelessWidget {
@@ -17,7 +17,7 @@ class UserProfileCard extends StatelessWidget {
         children: [
           CircleAvatar(
             radius: 30,
-            backgroundImage: AssetImage('assets/personal.jpg'),
+            backgroundImage: AssetImage('assets/images/profile/personal.jpg'),
           ),
           const SizedBox(width: 16),
           const Column(

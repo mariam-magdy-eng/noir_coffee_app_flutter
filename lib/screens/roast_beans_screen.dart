@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/coffee_product_model.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/models/coffee_product_model.dart';
 
 class RoastBeansScreen extends StatelessWidget {
   const RoastBeansScreen({super.key, required this.products});

@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/branch_model.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/models/branch_model.dart';
 
 class BranchsScreen extends StatefulWidget {
   const BranchsScreen({super.key});
@@ -11,6 +11,7 @@ class BranchsScreen extends StatefulWidget {
 class _BranchsScreenState extends State<BranchsScreen> {
   List<BranchModel> branches = branchesList;
   int selected = 0;
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -23,17 +24,20 @@ class _BranchsScreenState extends State<BranchsScreen> {
             children: [
               Row(
                 children: [
-                  Container(
-                    padding: EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: Color(0xFF2E2925),
-                      borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: Color(0xFF2E2925)),
-                    ),
-                    child: Icon(
-                      Icons.arrow_back,
-                      color: Colors.white,
-                      size: 18,
+                  InkWell(
+                    onTap: () => Navigator.pop(context),
+                    child: Container(
+                      padding: EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: Color(0xFF2E2925),
+                        borderRadius: BorderRadius.circular(16),
+                        border: Border.all(color: Color(0xFF2E2925)),
+                      ),
+                      child: Icon(
+                        Icons.arrow_back,
+                        color: Colors.white,
+                        size: 18,
+                      ),
                     ),
                   ),
                   SizedBox(width: 16),

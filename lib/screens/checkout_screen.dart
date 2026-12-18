@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/custom_wedgets_checkout/checkoutheader.dart';
-import 'package:flutter_team2_project/custom_wedgets_checkout/gold_button.dart';
-import 'package:flutter_team2_project/custom_wedgets_checkout/pickup_time_selector.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/screens/order_confirmation_screen.dart';
+import 'package:flutter_team2_project/widgets/checkout/checkoutheader.dart';
+import 'package:flutter_team2_project/widgets/checkout/gold_button.dart';
+import 'package:flutter_team2_project/widgets/checkout/pickup_time_selector.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
 
 class CheckoutScreen extends StatefulWidget {
@@ -120,11 +121,10 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
                 height: 52,
                 child: GoldButton(
                   onPressed: () {
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(
-                        content: Text(
-                          'Order placed! Payment: ${_payments[_selectedPayment].$1}',
-                        ),
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => OrderConfirmationScreen(),
                       ),
                     );
                   },

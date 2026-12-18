@@ -1,6 +1,7 @@
-import 'package:flutter/material.dart';
-import '../widgets/qr_card.dart';
-import '../widgets/status_card.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/screens/bottom_nav_bar.dart';
+import 'package:flutter_team2_project/widgets/qr_card.dart';
+import 'package:flutter_team2_project/widgets/status_card.dart';
 
 class OrderConfirmationScreen extends StatelessWidget {
   const OrderConfirmationScreen({super.key});
@@ -14,7 +15,7 @@ class OrderConfirmationScreen extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
           child: Column(
             children: [
-              Center(child: Image.asset("assets/Overlay+Border.png")),
+              Center(child: Image.asset("assets/icons/Overlay+Border.png")),
               const SizedBox(height: 8),
               Text(
                 "Order Confirmed",
@@ -47,6 +48,15 @@ class OrderConfirmationScreen extends StatelessWidget {
               const QrCard(),
               const SizedBox(height: 24),
               const StatusCard(),
+              const SizedBox(height: 24),
+              InkWell(
+                onTap: () => Navigator.pushAndRemoveUntil(
+                  context,
+                  MaterialPageRoute(builder: (context) => BottomNavBar()),
+                  (route) => false,
+                ),
+                child: Text("Return to Home"),
+              ),
             ],
           ),
         ),

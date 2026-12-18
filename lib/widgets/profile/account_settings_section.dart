@@ -1,8 +1,8 @@
-// ignore_for_file: deprecated_member_use
+﻿// ignore_for_file: deprecated_member_use
 
 import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
-import 'package:flutter_team2_project/profile&setting/profile_setting_tile.dart';
+import 'package:flutter_team2_project/widgets/profile/profile_setting_tile.dart';
 import 'package:flutter_team2_project/screens/order_history_screen.dart';
 
 class AccountSettingsSection extends StatefulWidget {

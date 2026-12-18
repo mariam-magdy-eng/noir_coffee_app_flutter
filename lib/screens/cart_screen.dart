@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/custom_wedgets_cart/cart_item_card.dart';
-import 'package:flutter_team2_project/custom_wedgets_checkout/gold_button.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/widgets/cart/cart_item_card.dart';
+import 'package:flutter_team2_project/widgets/checkout/gold_button.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
-import 'package:flutter_team2_project/custom_wedgets_cart/order_summary_card.dart';
-import 'package:flutter_team2_project/custom_wedgets_cart/promo_code_box.dart';
+import 'package:flutter_team2_project/widgets/cart/order_summary_card.dart';
+import 'package:flutter_team2_project/widgets/cart/promo_code_box.dart';
 import 'package:flutter_team2_project/screens/checkout_screen.dart';
 
 class CartScreen extends StatefulWidget {
@@ -23,7 +23,7 @@ class _CartScreenState extends State<CartScreen> {
       title: 'Velvet Caramel Macchiato',
       subtitle: 'Medium • Oat Milk',
       price: 7.00,
-      imageUrl: "assets/velvet.jpg",
+      imageUrl: "assets/images/products/velvet.jpg",
       quantity: 1,
     ),
     CartItemModel(
@@ -31,7 +31,7 @@ class _CartScreenState extends State<CartScreen> {
       title: 'Oat Cortado',
       subtitle: 'Small • Barista Oat',
       price: 5.50,
-      imageUrl: "assets/oat.jpg",
+      imageUrl: "assets/images/products/oat.jpg",
       quantity: 1,
     ),
   ];

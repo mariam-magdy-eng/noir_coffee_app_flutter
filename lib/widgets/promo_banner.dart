@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 class PromoBanner extends StatelessWidget {
   const PromoBanner({super.key});
@@ -17,7 +17,7 @@ class PromoBanner extends StatelessWidget {
         child: Stack(
           fit: StackFit.expand,
           children: [
-            Image.asset('assets/glass over a clear ice sphere.png', fit: BoxFit.cover),
+            Image.asset('assets/images/backgrounds/glass over a clear ice sphere.png', fit: BoxFit.cover),
             const DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(

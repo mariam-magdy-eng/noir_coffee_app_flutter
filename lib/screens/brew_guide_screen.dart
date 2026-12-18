@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/brew_guide_model.dart';
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_team2_project/models/brew_guide_model.dart';
 
 class BrewGuidesScreen extends StatelessWidget {
   const BrewGuidesScreen({super.key, required this.guides});

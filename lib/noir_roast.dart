@@ -13,7 +13,7 @@ class NoirRoast extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(brightness: Brightness.dark),
-      home: SearchScreen(),
+      home: (SplashScreen()),
     );
   }
 }

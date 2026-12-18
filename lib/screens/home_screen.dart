@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/widgets/homeheader.dart';
-import '../model/proudut_model.dart';
-import '../widgets/category_chips.dart';
-import '../widgets/home_search_bar.dart';
-import '../widgets/product_card.dart';
-import '../widgets/promo_banner.dart';
+import 'package:flutter_team2_project/models/proudut_model.dart';
+import 'package:flutter_team2_project/widgets/category_chips.dart';
+import 'package:flutter_team2_project/widgets/home_search_bar.dart';
+import 'package:flutter_team2_project/widgets/product_card.dart';
+import 'package:flutter_team2_project/widgets/promo_banner.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});

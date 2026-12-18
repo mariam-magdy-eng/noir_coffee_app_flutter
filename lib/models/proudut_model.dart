@@ -1,4 +1,4 @@
-class ProudctModel {
+﻿class ProudctModel {
   String image;
   String titel;
   String subtitel;
@@ -19,7 +19,7 @@ class ProudctModel {
 
 List<ProudctModel> favproudct = [
   ProudctModel(
-    image: "assets/Velvet Caramel Macchiato.png",
+    image: "assets/images/products/Velvet Caramel Macchiato.png",
     price: 6.50,
     titel: "Velvet Caramel",
     subtitel: "Medium • Oat Milk",
@@ -28,7 +28,7 @@ List<ProudctModel> favproudct = [
   ),
 
   ProudctModel(
-    image: "assets/Noir Espresso.png",
+    image: "assets/images/products/Noir Espresso.png",
     price: 4.75,
     titel: "Noir Espresso",
     subtitel: "Double Ristretto",
@@ -37,7 +37,7 @@ List<ProudctModel> favproudct = [
   ),
 
   ProudctModel(
-    image: "assets/Oat Cortado.png",
+    image: "assets/images/products/Oat Cortado.png",
     price: 5.50,
     titel: "Oat Cortado",
     subtitel: "Small • Barista Oat",
@@ -45,7 +45,7 @@ List<ProudctModel> favproudct = [
     rating: 4.9,
   ),
 ProudctModel(
-    image: "assets/Noir Mocha.png",
+    image: "assets/images/products/Noir Mocha.png",
     price: 6.25,
     titel: "Noir Mocha",
     subtitel: "72% Dark Cacao",

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:linear_progress_bar/linear_progress_bar.dart';
 import 'package:flutter_team2_project/screens/onboarding_screen.dart';
 
@@ -34,7 +34,7 @@ class _SplashScreenState extends State<SplashScreen> {
           image: DecorationImage(
             fit: BoxFit.cover,
             image: Image.asset(
-              "assets/Background roasted coffee beans texture.png",
+              "assets/images/backgrounds/Background roasted coffee beans texture.png",
             ).image,
           ),
         ),
@@ -45,7 +45,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 mainAxisSize: MainAxisSize.min,
 
                 children: [
-                  Image.asset("assets/Custom Gold Emblem Logo.png"),
+                  Image.asset("assets/icons/Custom Gold Emblem Logo.png"),
                   SizedBox(height: 24),
                   Text(
                     "NOIR ROAST",

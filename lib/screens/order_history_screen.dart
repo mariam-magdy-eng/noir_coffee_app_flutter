@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/models/cart_item_model.dart';
-import 'package:flutter_team2_project/order_history/order_history_card.dart';
-import 'package:flutter_team2_project/order_history/order_history_header.dart';
+import 'package:flutter_team2_project/widgets/order_history/order_history_card.dart';
+import 'package:flutter_team2_project/widgets/order_history/order_history_header.dart';
 
 class OrderHistoryScreen extends StatelessWidget {
   const OrderHistoryScreen({super.key});
