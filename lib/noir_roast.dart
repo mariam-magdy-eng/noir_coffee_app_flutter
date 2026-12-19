@@ -1,8 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/screens/login_screen.dart';
-import 'package:flutter_team2_project/screens/onboarding_screen.dart';
-import 'package:flutter_team2_project/screens/search_screen.dart';
-import 'package:flutter_team2_project/screens/signup_screen.dart';
 import 'package:flutter_team2_project/screens/splash_screen.dart';
 
 class NoirRoast extends StatelessWidget {
