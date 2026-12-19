@@ -11,53 +11,55 @@ class OrderConfirmationScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFF0F0E0E),
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
-          child: Column(
-            children: [
-              Center(child: Image.asset("assets/icons/Overlay+Border.png")),
-              const SizedBox(height: 8),
-              Text(
-                "Order Confirmed",
-                style: TextStyle(
-                  fontSize: 28,
-                  fontWeight: FontWeight.w700,
-                  color: Color(0xffFFFFFF),
-                ),
-              ),
-              const SizedBox(height: 8),
-              const Text.rich(
-                TextSpan(
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
+            child: Column(
+              children: [
+                Center(child: Image.asset("assets/icons/Overlay+Border.png")),
+                const SizedBox(height: 8),
+                Text(
+                  "Order Confirmed",
                   style: TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w400,
-                    color: Color(0xFFA39E93),
+                    fontSize: 28,
+                    fontWeight: FontWeight.w700,
+                    color: Color(0xffFFFFFF),
                   ),
-                  children: [
-                    TextSpan(text: 'Order '),
-                    TextSpan(
-                      text: '#NR-849',
-                      style: TextStyle(color: Color(0xFFD4AF37)),
+                ),
+                const SizedBox(height: 8),
+                const Text.rich(
+                  TextSpan(
+                    style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w400,
+                      color: Color(0xFFA39E93),
                     ),
-                    TextSpan(text: ' • Ready in 10 mins'),
-                  ],
+                    children: [
+                      TextSpan(text: 'Order '),
+                      TextSpan(
+                        text: '#NR-849',
+                        style: TextStyle(color: Color(0xFFD4AF37)),
+                      ),
+                      TextSpan(text: ' • Ready in 10 mins'),
+                    ],
+                  ),
+                  textAlign: TextAlign.center,
                 ),
-                textAlign: TextAlign.center,
-              ),
-              const SizedBox(height: 24),
-              const QrCard(),
-              const SizedBox(height: 24),
-              const StatusCard(),
-              const SizedBox(height: 24),
-              InkWell(
-                onTap: () => Navigator.pushAndRemoveUntil(
-                  context,
-                  MaterialPageRoute(builder: (context) => BottomNavBar()),
-                  (route) => false,
+                const SizedBox(height: 24),
+                const QrCard(),
+                const SizedBox(height: 24),
+                const StatusCard(),
+                const SizedBox(height: 24),
+                InkWell(
+                  onTap: () => Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => BottomNavBar()),
+                    (route) => false,
+                  ),
+                  child: Text("Return to Home"),
                 ),
-                child: Text("Return to Home"),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

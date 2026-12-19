@@ -44,7 +44,7 @@ class ProductCard extends StatelessWidget {
               child: SizedBox(
                 height: 135,
                 width: double.infinity,
-                child: Image.asset(item.imageAsset, fit: BoxFit.cover),
+                child: Image.asset(item.imageAsset, fit: BoxFit.fill),
               ),
             ),
             SizedBox(height: 10),

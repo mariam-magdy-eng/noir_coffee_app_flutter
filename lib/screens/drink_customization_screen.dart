@@ -45,7 +45,7 @@ class _DrinkCustomizationScreenState extends State<DrinkCustomizationScreen> {
                 Image.asset(
                   height: 280,
                   widget.product.image,
-                  fit: BoxFit.cover,
+                  fit: BoxFit.fill,
                   width: double.infinity,
                 ),
                 Padding(
