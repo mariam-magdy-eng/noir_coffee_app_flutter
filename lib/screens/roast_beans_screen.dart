@@ -11,7 +11,7 @@ class RoastBeansScreen extends StatelessWidget {
     return Expanded(
       child: GridView.builder(
         gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
-          maxCrossAxisExtent: 220,
+          maxCrossAxisExtent: 300,
           mainAxisExtent: 330,
           crossAxisSpacing: 12,
           mainAxisSpacing: 12,
