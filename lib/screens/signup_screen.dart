@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_team2_project/screens/login_screen.dart';
 import 'package:flutter_team2_project/widgets/app_back_button.dart';
 import 'package:flutter_team2_project/widgets/app_button.dart';
@@ -6,6 +6,7 @@ import 'package:flutter_team2_project/widgets/app_card.dart';
 import 'package:flutter_team2_project/widgets/code_button.dart';
 import 'package:flutter_team2_project/widgets/information_feild.dart';
 import 'package:flutter_team2_project/widgets/login_button.dart';
+import 'package:flutter_team2_project/widgets/verification_button.dart';
 
 class SignupScreen extends StatelessWidget {
   const SignupScreen({super.key});
@@ -138,39 +139,47 @@ class SignupScreen extends StatelessWidget {
                             ),
                           ),
 
-                          Image.asset("assets/icons/Text.png", width: 20, height: 20),
+                          Image.asset("assets/Text.png", width: 20, height: 20),
                         ],
                       ),
                       SizedBox(height: 16),
 
                       Row(
                         children: [
-                          CodeButton(
+                          VerificationButton(
                             text: "4",
+                            hint: "4",
                             textColor: Color(0xffFFFFFF),
                             backgroundColor: Color(0xff26221F),
                             borderColor: Color(0xff2E2925),
+                            focusedBorderColor: Color(0xffD4AF37),
                           ),
                           SizedBox(width: 16),
-                          CodeButton(
+                          VerificationButton(
                             text: "8",
+                            hint: "8",
                             textColor: Color(0xffFFFFFF),
                             backgroundColor: Color(0xff26221F),
                             borderColor: Color(0xff2E2925),
+                            focusedBorderColor: Color(0xffD4AF37),
                           ),
                           SizedBox(width: 16),
-                          CodeButton(
+                          VerificationButton(
                             text: "•",
-                            textColor: Color(0xffFFFFFF),
-                            backgroundColor: Color(0xff26221F),
-                            borderColor: Color(0xffD4AF37),
-                          ),
-                          SizedBox(width: 16),
-                          CodeButton(
-                            text: "•",
+                            hint: "•",
                             textColor: Color(0xffFFFFFF),
                             backgroundColor: Color(0xff26221F),
                             borderColor: Color(0xff2E2925),
+                            focusedBorderColor: Color(0xffD4AF37),
+                          ),
+                          SizedBox(width: 16),
+                          VerificationButton(
+                            text: "•",
+                            hint: "•",
+                            textColor: Color(0xffFFFFFF),
+                            backgroundColor: Color(0xff26221F),
+                            borderColor: Color(0xff2E2925),
+                            focusedBorderColor: Color(0xffD4AF37),
                           ),
                         ],
                       ),
