@@ -1,21 +1,46 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/widgets/app_back_button.dart';
-import 'package:flutter_team2_project/widgets/app_button.dart';
-import 'package:flutter_team2_project/widgets/app_card.dart';
-import 'package:flutter_team2_project/widgets/filter_chip_button.dart';
-import 'package:flutter_team2_project/widgets/recent_search_button.dart';
-import 'package:flutter_team2_project/widgets/search_button.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/app_back_button.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/app_button.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/app_card.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/filter_chip_button.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/recent_search_button.dart';
+import 'package:noir_roast_luxury_coffee_app/widgets/search_button.dart';
 
-class SearchScreen extends StatelessWidget {
+class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});
+
+  @override
+  State<SearchScreen> createState() => _SearchScreenState();
+}
+
+class _SearchScreenState extends State<SearchScreen> {
+  final Set<String> selectedFilters = {};
+  double price = 12;
+  double caffeine = 120;
+  String get caffeineLabel {
+    if (caffeine == 0) return 'Decaf';
+    if (caffeine < 80) return 'Low (${caffeine.round()} mg)';
+    if (caffeine < 160) return 'Medium (${caffeine.round()} mg)';
+    return 'High (${caffeine.round()} mg)';
+  }
+
+  void toggleFilter(String label) {
+    setState(() {
+      if (selectedFilters.contains(label)) {
+        selectedFilters.remove(label);
+      } else {
+        selectedFilters.add(label);
+      }
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: SingleChildScrollView(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 24),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 24),
+          child: SingleChildScrollView(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
 
@@ -24,7 +49,6 @@ class SearchScreen extends StatelessWidget {
                   children: [
                     AppBackButton(
                       icon: Icons.arrow_back,
-                      onTap: () => Navigator.pop(context),
                       backgroundColor: Color(0xff1C1917),
                       iconColor: Color(0xffFFFFFF),
                       borderColor: Color(0xff2E2925),
@@ -108,7 +132,7 @@ class SearchScreen extends StatelessWidget {
                             ),
                           ),
                           Text(
-                            "Up to \$12.00",
+                            "Up to \$${price.toStringAsFixed(2)}",
                             style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight(500),
@@ -117,14 +141,20 @@ class SearchScreen extends StatelessWidget {
                           ),
                         ],
                       ),
-
                       SizedBox(height: 8),
-                      Container(
-                        height: 8,
-                        width: double.infinity,
-                        decoration: BoxDecoration(
-                          color: Color(0xff26221F),
-                          borderRadius: BorderRadius.circular(9999),
+                      SliderTheme(
+                        data: SliderTheme.of(context).copyWith(
+                          trackHeight: 8,
+                          activeTrackColor: Color(0xffD98B5F),
+                          inactiveTrackColor: Color(0xff26221F),
+                          thumbColor: Color(0xffD98B5F),
+                          overlayShape: SliderComponentShape.noOverlay,
+                        ),
+                        child: Slider(
+                          value: price,
+                          min: 4,
+                          max: 24,
+                          onChanged: (v) => setState(() => price = v),
                         ),
                       ),
                       SizedBox(height: 8),
@@ -175,7 +205,7 @@ class SearchScreen extends StatelessWidget {
                             ),
                           ),
                           Text(
-                            "Medium (120 mg)",
+                            caffeineLabel,
                             style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight(500),
@@ -185,12 +215,19 @@ class SearchScreen extends StatelessWidget {
                         ],
                       ),
                       SizedBox(height: 8),
-                      Container(
-                        height: 8,
-                        width: double.infinity,
-                        decoration: BoxDecoration(
-                          color: Color(0xff26221F),
-                          borderRadius: BorderRadius.circular(9999),
+                      SliderTheme(
+                        data: SliderTheme.of(context).copyWith(
+                          trackHeight: 8,
+                          activeTrackColor: Color(0xffD98B5F),
+                          inactiveTrackColor: Color(0xff26221F),
+                          thumbColor: Color(0xffD98B5F),
+                          overlayShape: SliderComponentShape.noOverlay,
+                        ),
+                        child: Slider(
+                          value: caffeine,
+                          min: 0,
+                          max: 240,
+                          onChanged: (v) => setState(() => caffeine = v),
                         ),
                       ),
                       SizedBox(height: 8),
@@ -241,13 +278,15 @@ class SearchScreen extends StatelessWidget {
                     FilterChipButton(
                       text: "Sugar-Free",
                       icon: Icons.check_circle_outline,
-                      isSelected: false,
+                      isSelected: selectedFilters.contains("Sugar-Free"),
+                      onTap: () => toggleFilter("Sugar-Free"),
                     ),
                     SizedBox(width: 8),
                     FilterChipButton(
                       text: "Dairy-Free",
                       icon: Icons.check_circle,
-                      isSelected: true,
+                      isSelected: selectedFilters.contains("Dairy-Free"),
+                      onTap: () => toggleFilter("Dairy-Free"),
                     ),
                   ],
                 ),
@@ -255,7 +294,8 @@ class SearchScreen extends StatelessWidget {
                 FilterChipButton(
                   text: "Iced",
                   icon: Icons.ac_unit,
-                  isSelected: true,
+                  isSelected: selectedFilters.contains("Iced"),
+                  onTap: () => toggleFilter("Iced"),
                 ),
                 SizedBox(height: 62),
                 AppButton(
