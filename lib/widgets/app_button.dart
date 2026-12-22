@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:linear_progress_bar/ui/dots_indicator.dart';
 
 class AppButton extends StatelessWidget {
   const AppButton({

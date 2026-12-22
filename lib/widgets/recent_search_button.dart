@@ -7,36 +7,48 @@ class RecentSearchButton extends StatelessWidget {
     required this.icon,
     required this.textColor,
     required this.iconColor,
+    this.isSelected = false,
+    this.onTap,
   });
+
   final String text;
   final Icon icon;
   final Color textColor;
   final Color iconColor;
+  final bool isSelected;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: 36,
-      width: 160,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(9999),
-        color: Color(0xff2E2925),
-        border: Border.all(color: Color(0xff1C1917)),
-      ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Icon(icon.icon, color: iconColor),
-          SizedBox(width: 4),
-          Text(
-            text,
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight(500),
-              color: Color(0xffA39E93),
-            ),
+    const gold = Color(0xffD4AF37);
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(9999),
+      child: Container(
+        height: 36,
+        padding: const EdgeInsets.symmetric(horizontal: 14),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(9999),
+          color: isSelected ? const Color(0xff2E2218) : const Color(0xff1C1917),
+          border: Border.all(
+            color: isSelected ? gold : const Color(0xff2E2925),
           ),
-        ],
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon.icon, size: 16, color: isSelected ? gold : iconColor),
+            const SizedBox(width: 6),
+            Text(
+              text,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w500,
+                color: isSelected ? Colors.white : textColor,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
