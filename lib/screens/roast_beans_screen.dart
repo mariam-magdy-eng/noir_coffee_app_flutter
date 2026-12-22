@@ -11,7 +11,7 @@ class RoastBeansScreen extends StatelessWidget {
     return Expanded(
       child: GridView.builder(
         gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
-          maxCrossAxisExtent: 220,
+          maxCrossAxisExtent: 300,
           mainAxisExtent: 330,
           crossAxisSpacing: 12,
           mainAxisSpacing: 12,
@@ -44,7 +44,7 @@ class ProductCard extends StatelessWidget {
               child: SizedBox(
                 height: 135,
                 width: double.infinity,
-                child: Image.asset(item.imageAsset, fit: BoxFit.cover),
+                child: Image.asset(item.imageAsset, fit: BoxFit.fill),
               ),
             ),
             SizedBox(height: 10),

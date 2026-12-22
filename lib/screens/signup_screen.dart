@@ -1,9 +1,6 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/screens/login_screen.dart';
+
 import 'package:flutter_team2_project/widgets/app_back_button.dart';
 import 'package:flutter_team2_project/widgets/app_button.dart';
-import 'package:flutter_team2_project/widgets/app_card.dart';
-import 'package:flutter_team2_project/widgets/code_button.dart';
 import 'package:flutter_team2_project/widgets/information_feild.dart';
 import 'package:flutter_team2_project/widgets/login_button.dart';
 import 'package:flutter_team2_project/widgets/verification_button.dart';
@@ -29,22 +26,14 @@ class SignupScreen extends StatelessWidget {
                       backgroundColor: Color(0xff1C1917),
                       iconColor: Color(0xffFFFFFF),
                       borderColor: Color(0xff2E2925),
-                      onTap: () {
-                        Navigator.pushReplacement(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) => LoginScreen(),
-                          ),
-                        );
-                      },
+                      onTap: () => Navigator.pop(context),
                     ),
-
                     Text(
                       "NOIR ROAST",
                       style: TextStyle(
-                        fontSize: 11,
-                        fontWeight: FontWeight(600),
-                        color: Color(0xffD4AF37),
+                        fontSize: 13,
+                        fontWeight: FontWeight.w500,
+                        color: Color(0xffFFFFFF),
                       ),
                     ),
                   ],
@@ -55,196 +44,150 @@ class SignupScreen extends StatelessWidget {
                   "Create Account",
                   style: TextStyle(
                     fontSize: 28,
-                    fontWeight: FontWeight(700),
+                    fontWeight: FontWeight.w700,
                     color: Color(0xffFFFFFF),
                   ),
                 ),
                 SizedBox(height: 4),
-
                 Text(
-                  "Register your details and verify your mobile number \nto join Reserve.",
+                  "Sign up to access your reserve brews and \nsaved orders.",
                   style: TextStyle(
                     fontSize: 14,
-                    fontWeight: FontWeight(400),
+                    fontWeight: FontWeight.w400,
                     color: Color(0xffA39E93),
                   ),
                 ),
+                SizedBox(height: 36),
 
-                SizedBox(height: 74),
                 Text(
                   "Full Name",
                   style: TextStyle(
                     fontSize: 13,
-                    fontWeight: FontWeight(500),
+                    fontWeight: FontWeight.w500,
                     color: Color(0xffA39E93),
                   ),
                 ),
                 SizedBox(height: 8),
-
                 InformationFeild(
                   hintText: "Julian Vance",
                   prefixIcon: Icons.person_outlined,
                   iconDataColor: Color(0xffA39E93),
                 ),
+                SizedBox(height: 20),
 
-                SizedBox(height: 24),
                 Text(
-                  "Phone Number",
+                  "Email",
                   style: TextStyle(
                     fontSize: 13,
-                    fontWeight: FontWeight(500),
+                    fontWeight: FontWeight.w500,
                     color: Color(0xffA39E93),
                   ),
                 ),
                 SizedBox(height: 8),
-
                 InformationFeild(
-                  hintText: "+1 (415) 890-3412",
-                  prefixIcon: Icons.call_outlined,
+                  hintText: "julian@noirroast.com",
+                  prefixIcon: Icons.mail_outline,
                   iconDataColor: Color(0xffA39E93),
                 ),
-
                 SizedBox(height: 20),
 
-                AppCard(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  "Verification Code",
-                                  style: TextStyle(
-                                    fontSize: 16,
-                                    fontWeight: FontWeight(600),
-                                    color: Color(0xffFFFFFF),
-                                  ),
-                                ),
-                                SizedBox(height: 6),
-                                Text(
-                                  "Enter the 4-digit SMS code",
-                                  style: TextStyle(
-                                    fontSize: 14,
-                                    fontWeight: FontWeight(400),
-                                    color: Color(0xffA39E93),
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
 
-                          Image.asset("assets/Text.png", width: 20, height: 20),
-                        ],
-                      ),
-                      SizedBox(height: 16),
 
-                      Row(
-                        children: [
-                          VerificationButton(
-                            text: "4",
-                            hint: "4",
-                            textColor: Color(0xffFFFFFF),
-                            backgroundColor: Color(0xff26221F),
-                            borderColor: Color(0xff2E2925),
-                            focusedBorderColor: Color(0xffD4AF37),
-                          ),
-                          SizedBox(width: 16),
-                          VerificationButton(
-                            text: "8",
-                            hint: "8",
-                            textColor: Color(0xffFFFFFF),
-                            backgroundColor: Color(0xff26221F),
-                            borderColor: Color(0xff2E2925),
-                            focusedBorderColor: Color(0xffD4AF37),
-                          ),
-                          SizedBox(width: 16),
-                          VerificationButton(
-                            text: "•",
-                            hint: "•",
-                            textColor: Color(0xffFFFFFF),
-                            backgroundColor: Color(0xff26221F),
-                            borderColor: Color(0xff2E2925),
-                            focusedBorderColor: Color(0xffD4AF37),
-                          ),
-                          SizedBox(width: 16),
-                          VerificationButton(
-                            text: "•",
-                            hint: "•",
-                            textColor: Color(0xffFFFFFF),
-                            backgroundColor: Color(0xff26221F),
-                            borderColor: Color(0xff2E2925),
-                            focusedBorderColor: Color(0xffD4AF37),
-                          ),
-                        ],
-                      ),
-
-                      SizedBox(height: 16),
-                      Row(
-                        children: [
-                          Text(
-                            "Expires in 01:45",
-                            style: TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight(500),
-                              color: Color(0xffA39E93),
-                            ),
-                          ),
-                          SizedBox(width: 120),
-
-                          Text(
-                            "Resend Code",
-                            style: TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight(500),
-                              color: Color(0xffC67C4E),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
+                Text(
+                  "Confirm Password",
+                  style: TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w500,
+                    color: Color(0xffA39E93),
                   ),
+                ),
+                SizedBox(height: 8),
+                InformationFeild(
+                  hintText: "Re-enter your password",
+                  prefixIcon: Icons.lock_outline,
+                  iconDataColor: Color(0xffA39E93),
+                  suffixIcon: Icons.visibility_off_outlined,
+                ),
+                SizedBox(height: 28),
+
+                AppButton(
+                  text: "Sign Up",
+                  color: Color(0xffC67C4E),
+                  textColor: Color(0xff0F0E0E),
+                  onTap: () => Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => BottomNavBar()),
+                    (route) => false,
+                  ),
+                ),
+                SizedBox(height: 28),
+
+                Row(
+                  children: [
+                    Expanded(
+                      child: Divider(color: Color(0xff2E2925), thickness: 1),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 16),
+                      child: Text(
+                        "or continue with",
+                        style: TextStyle(
+                          fontSize: 14,
+                          color: Color(0xffA39E93),
+                        ),
+                      ),
+                    ),
+                    Expanded(
+                      child: Divider(color: Color(0xff2E2925), thickness: 1),
+                    ),
+                  ],
                 ),
                 SizedBox(height: 24),
 
-                AppButton(
-                  text: "Verify & Continue",
-                  color: Color(0xffC67C4E),
-                  textColor: Color(0xff0F0E0E),
-                  /* onTap: () {
-                    Navigator.pushAndRemoveUntil(context, MaterialPageRoute(builder: (context)=>), (e)=>false);
-                  },*/
+                Row(
+                  children: [
+                    Expanded(
+                      child: LoginButton(
+                        text: "Google",
+                        textColor: Color(0xffFFFFFF),
+                        color: Color(0xff2E2925),
+                        image: "assets/icons/Vector.png",
+                        borderColor: Color(0xff1C1917),
+                      ),
+                    ),
+                    SizedBox(width: 10),
+                    Expanded(
+                      child: LoginButton(
+                        text: "Apple",
+                        textColor: Color(0xffFFFFFF),
+                        color: Color(0xff2E2925),
+                        image: "assets/icons/Vector (1).png",
+                        borderColor: Color(0xff1C1917),
+                      ),
+                    ),
+                  ],
                 ),
+                SizedBox(height: 20),
 
-                SizedBox(height: 74),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      "Already a member?",
-                      style: TextStyle(fontSize: 14, color: Color(0xffA39E93)),
+                      "Already have an account?",
+                      style: TextStyle(
+                        fontWeight: FontWeight.w600,
+                        color: Color(0xffFFFFFF),
+                      ),
                     ),
-
+                    SizedBox(width: 6),
                     InkWell(
                       onTap: () {
-                        Navigator.pushAndRemoveUntil(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) => LoginScreen(),
-                          ),
-                          (e) => false,
-                        );
+                        Navigator.pop(context);
                       },
                       child: Text(
                         "Login",
                         style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight(500),
+                          fontWeight: FontWeight.w600,
                           color: Color(0xffC67C4E),
                         ),
                       ),

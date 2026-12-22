@@ -42,6 +42,5 @@ class SearchButton extends StatelessWidget {
         ),
       ),
     );
-    ;
   }
 }
