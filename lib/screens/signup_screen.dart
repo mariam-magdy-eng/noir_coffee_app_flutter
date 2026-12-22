@@ -1,9 +1,9 @@
-﻿import 'package:flutter/material.dart';
-import 'package:flutter_team2_project/Screens/bottom_nav_bar.dart';
+
 import 'package:flutter_team2_project/widgets/app_back_button.dart';
 import 'package:flutter_team2_project/widgets/app_button.dart';
 import 'package:flutter_team2_project/widgets/information_feild.dart';
 import 'package:flutter_team2_project/widgets/login_button.dart';
+import 'package:flutter_team2_project/widgets/verification_button.dart';
 
 class SignupScreen extends StatelessWidget {
   const SignupScreen({super.key});
@@ -91,22 +91,7 @@ class SignupScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 20),
 
-                Text(
-                  "Password",
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w500,
-                    color: Color(0xffA39E93),
-                  ),
-                ),
-                SizedBox(height: 8),
-                InformationFeild(
-                  hintText: "Enter your password",
-                  prefixIcon: Icons.lock_outline,
-                  iconDataColor: Color(0xffA39E93),
-                  suffixIcon: Icons.visibility_off_outlined,
-                ),
-                SizedBox(height: 20),
+
 
                 Text(
                   "Confirm Password",
