@@ -7,6 +7,7 @@ class NoirRoast extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'Noir Roast',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(brightness: Brightness.dark),
       home: (SplashScreen()),
